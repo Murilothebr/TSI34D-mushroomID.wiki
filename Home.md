@@ -1,6 +1,6 @@
-# 🍄 Identificação de Cogumelos
+# 🍄 Identificação de Cogumelos (Mushroom Id)
 
-Bem-vindo à Wiki do **Identificação de Cogumelos**! Este projeto tem como objetivo auxiliar no aprendizado da identificação de cogumelos através de um sistema interativo de quiz.
+Bem-vindo à Wiki do **Mushroom Id**! Este projeto tem como objetivo auxiliar no aprendizado da identificação de cogumelos através de um sistema interativo de quiz.
 
 ## 📌 Sobre o Projeto
 O sistema permite que administradores cadastrem novas espécies de cogumelos com imagens e descrições. Os usuários podem visualizar esses cogumelos em forma de cards e tentar adivinhar a espécie correta com base nas informações fornecidas.
