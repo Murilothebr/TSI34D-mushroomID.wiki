@@ -22,7 +22,7 @@ O projeto busca tornar o aprendizado sobre cogumelos mais acessível e dinâmico
 
 ## 🔧 Tecnologias Utilizadas
 - **Linguagem**: PHP
-- **Framework**: Framework PHP da disciplina
+- **Framework**: Framework da disciplina Desenvolvimento de Aplicações Back-End desenvolvido em PHP
 - **Banco de Dados**: PostgreSQL
 - **Infraestrutura**: Docker
 
