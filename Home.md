@@ -5,7 +5,7 @@ Vídeo sobre o projeto: https://github.com/Murilothebr/TSI34D-mushroomID/wiki
 Bem-vindo à Wiki do **Mushroom Id**! Este projeto tem como objetivo auxiliar no aprendizado da identificação de cogumelos através de um sistema interativo de quiz.
 
 ## 📌 Sobre o Projeto
-O sistema permite que administradores cadastrem novas espécies de cogumelos com imagens e descrições. Os usuários podem visualizar esses cogumelos em forma de cards e tentar adivinhar a espécie correta com base nas informações fornecidas.
+Este sistema tem como objetivo tornar o aprendizado sobre cogumelos mais interativo e educativo. Os usuários exploram diferentes espécies apresentadas em cards visuais e são desafiados a identificar corretamente a espécie com base nas informações exibidas. A proposta une conhecimento e gamificação para facilitar o reconhecimento e estudo de cogumelos.
 
 ## 🎯 Objetivo
 O projeto busca tornar o aprendizado sobre cogumelos mais acessível e dinâmico, promovendo conscientização e evitando erros na identificação, que podem ter consequências graves.
