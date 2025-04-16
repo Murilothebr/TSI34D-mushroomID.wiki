@@ -14,6 +14,7 @@ O projeto busca tornar o aprendizado sobre cogumelos mais acessível e dinâmico
 - **Cadastro de Cogumelos**: Administradores podem adicionar novas espécies com fotos e descrições.
 - **Quiz Interativo**: Os usuários tentam identificar os cogumelos com base nas informações disponíveis.
 - **Feedback Imediato**: O sistema informa se a resposta do usuário está correta ou errada.
+- **Sistema de ranking**: O sistema vai rankear os usuarios com base na maior sequencia de acertos consecutivos.
 
 ## 🏆 Impacto Esperado
 - Melhorar o conhecimento sobre cogumelos de forma lúdica e interativa.
