@@ -4,7 +4,7 @@
 
 Sobre as atividades e diagramas
 
-O Mushroom se concentra em tres atividades principais: A indentificação de cogulos (mini-game) pelos usuarios, A criação dos cogumelos pelo admin, e a parte do ranking de acertos realizada pela sistema internamente.
+O MushroomID se concentra em tres atividades principais: A indentificação de cogulos (mini-game) pelos usuarios, A criação dos cogumelos pelo admin, e a parte do ranking de acertos realizada pela sistema internamente.
 
 ----------------------------------------------------------------------------------------
 
