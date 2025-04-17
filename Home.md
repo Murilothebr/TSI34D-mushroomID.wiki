@@ -1,6 +1,8 @@
 # 🍄 Identificação de Cogumelos (Mushroom Id)
 
-Vídeo sobre o projeto: https://github.com/Murilothebr/TSI34D-mushroomID/wiki
+Vídeo sobre o projeto: https://drive.google.com/file/d/1-xxVRJlA45w34Gz238XwmCOj6Ju9fo6G/view?usp=sharing
+
+Vídeo sobre o projeto com camera: https://drive.google.com/file/d/1T0kgwcKmUspeKy9bjmgW4Bg9Us7HbTlq/view?usp=sharing
 
 Bem-vindo à Wiki do **Mushroom Id**! Este projeto tem como objetivo auxiliar no aprendizado da identificação de cogumelos através de um sistema interativo de quiz.
 
